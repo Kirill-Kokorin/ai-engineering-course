@@ -1,0 +1,9 @@
+# Агент и MCP (версии как в module_06 / module_07)
+mcp==2.0.0
+langchain-core==1.5.3
+langchain-gigachat==0.5.1
+gigachat==0.2.1
+python-dotenv==1.2.2
+# RAG: dense-поиск как в модулях 3-4 (без Docker; без этого пакета работает резервный BM25)
+sentence-transformers==5.6.0
+numpy==2.4.6
