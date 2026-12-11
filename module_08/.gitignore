@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+data/.index_cache/
+data/audit_log.jsonl
+data/tickets.jsonl
+outbox/*
+!outbox/README.md
+!outbox/demo/
+!outbox/demo/**
+
